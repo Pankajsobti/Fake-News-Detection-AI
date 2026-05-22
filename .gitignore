@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+saved_models/
+
+# Dataset (optional)
+dataset/
+
+# Node
+node_modules/
+
+# Build folders
+build/
+dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Cache
+.cache/
